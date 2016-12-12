@@ -1,3 +1,9 @@
+* [Home](https://github.com/hrjaramillo1/Tarea2/wiki)
+* [Obtener una base de datos publica](https://github.com/hrjaramillo1/Tarea2/wiki/Obtener-una-base-de-datos-publica)
+* [Creación de base de datos](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-base-de-datos)
+* [Conectar mysql con GlassFish Server](https://github.com/hrjaramillo1/Tarea2/wiki/Conectar-mysql-con-GlassFish-Server)
+
+
 Creamos una nueva aplicación java 
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(24).png)
@@ -53,3 +59,7 @@ limpiamos y construimos
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(36).png)
 
 y así podemos proceder con la creación del Beans.
+
+
+* [Creación de sesion beans](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-sesion-beans)
+* [Creación del cliente web](https://github.com/hrjaramillo1/Tarea2/wiki/Creación-del-cliente-web)
