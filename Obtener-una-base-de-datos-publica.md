@@ -2,7 +2,7 @@
 
 ## Configurar el apache y mysql para poder acceder desde otro equipo
 
-Lo primero que tenemos que hacer es darle una ip estatica a nuestra maquina virtual para que no se cambie mientras la tenemos habilida como publica
+Lo primero que tenemos que hacer es darle una ip estática a nuestra maquina virtual para que no se cambie mientras la tenemos habilida como pública y algo muy importante es desactivar el firewall para que tengan acceso desde fuera otras computadoras
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/bbcdd204eeac26e283522fc4711fd8067dbfff14/Captura%20de%20pantalla%20(5).png)
 
