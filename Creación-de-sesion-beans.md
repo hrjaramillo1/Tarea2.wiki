@@ -1,1 +1,26 @@
-vfvd
+Ahora crearemos la beans de sesión que son invocados por un cliente para realizar una operación de negocio específico.
+
+Para ello creamos un nuevo proyecto seleccionamos Java EE y luego EJB module
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(37).png)
+
+Le damos un nombre al proyecto
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(38).png)
+
+Le damos en siguiente
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(39).png)
+
+Ahora creamos un java class
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(40).png)
+
+Le damos un nombre a la clase y seleccionamos el paquete a donde queremos alojar la clase
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(41).png)
+
+Ahora tenemos que agregar el .jar de nuestro proyecto de la clase entidad para ello damos clic derecho y propiedades
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(42).png)
+
