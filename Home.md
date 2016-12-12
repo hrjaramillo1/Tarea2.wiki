@@ -6,13 +6,9 @@ se necesita:
 * sistema operativo para la maquina virtual (windows 7 ultimate)
 * netbeans
 
-## Configurar el apache y mysql para poder acceder desde otro equipo
-
-Lo primero que tenemos que hacer es darle una ip estatica a nuestra maquina virtual para que no se cambie mientras la tenemos habilida como publica
-
-![](https://github.com/hrjaramillo1/clase_entidad/blob/bbcdd204eeac26e283522fc4711fd8067dbfff14/Captura%20de%20pantalla%20(5).png)
-
-Ahora iniciamos los servicios de apache y mysql
-
-![](https://github.com/hrjaramillo1/clase_entidad/blob/bbcdd204eeac26e283522fc4711fd8067dbfff14/Captura%20de%20pantalla%20(6).png)
-
+Obtener una base de datos publica
+creación de base de datos
+conectar mysql con GlassFish Server
+creacion de clases entidad
+creacion de sesion beans
+creacion del cliente web
