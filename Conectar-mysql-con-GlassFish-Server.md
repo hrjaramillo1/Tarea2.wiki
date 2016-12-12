@@ -1,3 +1,7 @@
+* [Home](https://github.com/hrjaramillo1/Tarea2/wiki)
+* [Obtener una base de datos publica](https://github.com/hrjaramillo1/Tarea2/wiki/Obtener-una-base-de-datos-publica)
+* [Creación de base de datos](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-base-de-datos)
+
 Primero se crea una nueva conexión dando clic derecho sobre bases de datos
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/45f774a9e41fdce6a7bd2851f22666b0847d171c/Captura%20de%20pantalla%20(16).png) 
@@ -25,3 +29,8 @@ Ahora en donde dice servidor colocamos la ip del servidor colocamos el puerto de
 Y podemos observar que se ha creado la conexión 
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/45f774a9e41fdce6a7bd2851f22666b0847d171c/Captura%20de%20pantalla%20(23).png)
+
+
+* [Creación de clases entidad](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-clases-entidad)
+* [Creación de sesion beans](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-sesion-beans)
+* [Creación del cliente web](https://github.com/hrjaramillo1/Tarea2/wiki/Creación-del-cliente-web)
