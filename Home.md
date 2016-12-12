@@ -4,11 +4,11 @@ se necesita:
 * vmware
 * wamp server
 * sistema operativo para la maquina virtual (windows 7 ultimate)
-* netbeans
+* Netbeans
 
-Obtener una base de datos publica
-creación de base de datos
-conectar mysql con GlassFish Server
-creacion de clases entidad
-creacion de sesion beans
-creacion del cliente web
+* Obtener una base de datos publica 
+* Creación de base de datos
+* Conectar mysql con GlassFish Server
+* Creación de clases entidad
+* Creación de sesion beans
+* Creación del cliente web
