@@ -5,6 +5,11 @@
 * [Creación de clases entidad](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-clases-entidad)
 
 
+Ubicación del proyecto de sesion beans
+
+[Sesion beans](https://github.com/hrjaramillo1/sesion_beans)
+
+
 Ahora crearemos la beans de sesión que son invocados por un cliente para realizar una operación de negocio específico.
 
 Para ello creamos un nuevo proyecto seleccionamos Java EE y luego EJB module
