@@ -1,3 +1,10 @@
+* [Home](https://github.com/hrjaramillo1/Tarea2/wiki)
+* [Obtener una base de datos publica](https://github.com/hrjaramillo1/Tarea2/wiki/Obtener-una-base-de-datos-publica)
+* [Creación de base de datos](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-base-de-datos)
+* [Conectar mysql con GlassFish Server](https://github.com/hrjaramillo1/Tarea2/wiki/Conectar-mysql-con-GlassFish-Server)
+* [Creación de clases entidad](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-clases-entidad)
+
+
 Ahora crearemos la beans de sesión que son invocados por un cliente para realizar una operación de negocio específico.
 
 Para ello creamos un nuevo proyecto seleccionamos Java EE y luego EJB module
@@ -55,3 +62,6 @@ Y limpiamos y construimos
 ![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(49).png)
 
 Y continuamos con el cliente web
+
+
+* [Creación del cliente web](https://github.com/hrjaramillo1/Tarea2/wiki/Creación-del-cliente-web)
