@@ -5,6 +5,9 @@
 * [Creación de clases entidad](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-clases-entidad)
 * [Creación de sesion beans](https://github.com/hrjaramillo1/Tarea2/wiki/Creaci%C3%B3n-de-sesion-beans)
 
+Ubicación del proyecto de cliente web 
+
+[Cliente web](https://github.com/hrjaramillo1/cliente_web)
 
 
 Ahora creamos nuestra aplicación web cliente la cual es la que utilizara y podrá mostrar al usuario
