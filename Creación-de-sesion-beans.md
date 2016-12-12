@@ -35,3 +35,13 @@ Nos dirigimos a donde tenemos nuestro proyecto de clases entidad y buscamos nues
 Ahora lo agregamos
 
 ![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(45).png)
+
+Ahora necesitamos dos datos importantes que serian el "nombre de la unidad de persistencia" y el "nombre del query que queremos obtener"
+
+el primero se lo obtiene del archivo persistence.xml que esta ubicado en el proyecto de clases entidad
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(46).png)
+
+
+y el segundo se lo encuentra en la clase a partir de la base de datos
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(47).png)
