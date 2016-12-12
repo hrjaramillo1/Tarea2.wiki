@@ -45,3 +45,13 @@ el primero se lo obtiene del archivo persistence.xml que esta ubicado en el proy
 y el segundo se lo encuentra en la clase a partir de la base de datos
 
 ![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(47).png)
+
+Y asi nos quedaria el codigo completo 
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(48).png)
+
+Y limpiamos y construimos
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(49).png)
+
+Y continuamos con el cliente web
