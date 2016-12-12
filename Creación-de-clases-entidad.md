@@ -4,6 +4,10 @@
 * [Conectar mysql con GlassFish Server](https://github.com/hrjaramillo1/Tarea2/wiki/Conectar-mysql-con-GlassFish-Server)
 
 
+Ubicación del proyecto de clases entidad
+
+[clases entidad](https://github.com/hrjaramillo1/clase_entidad)
+
 Creamos una nueva aplicación java 
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(24).png)
