@@ -35,3 +35,21 @@ Como va hacer para acceso remoto ponemos @Remote pero nos da error para corregir
 clic derecho sobre el proyecto y le damos en propiedades
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(32).png)
+
+Ahora seleccionamos biblioteca y luego añadir biblioteca
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(33).png)
+
+Seleccionamos java EE 7 
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(34).png)
+
+Y podemos observar que no nos da ningún error y así podemos agregar nuestro método para poder obtener todos los datos de la base de datos mysql
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(35).png)
+
+limpiamos y construimos 
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(36).png)
+
+y así podemos proceder con la creación del Beans.
