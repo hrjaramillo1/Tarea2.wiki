@@ -18,4 +18,20 @@ Aquí nos aparecerán las tablas que tenemos disponibles las cuales las agregamo
 
 ![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(28).png)
 
+Asignamos el paquete a donde queremos que se ubique nuestra clase
 
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(29).png)
+
+Y seleccionamos el nombre completo de la tabla y el nombre de los atributos y terminamos
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(30).png)
+
+Una vez que tengamos nuestra clase entidad tenemos que crear nuestra interface para lo cual procederemos de la siguiente manera damos clic derecho sobre el paquete y seleccionamos new java interfaces
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(31).png)
+
+Como va hacer para acceso remoto ponemos @Remote pero nos da error para corregir este error tenemos que agregar el API de java EE que lo hacemos de la siguiente manera:
+
+clic derecho sobre el proyecto y le damos en propiedades
+
+![](https://github.com/hrjaramillo1/clase_entidad/blob/b66029a7ccf0ef7634fb39951b4b071ba4a367da/Captura%20de%20pantalla%20(32).png)
