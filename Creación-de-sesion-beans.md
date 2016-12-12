@@ -24,3 +24,14 @@ Ahora tenemos que agregar el .jar de nuestro proyecto de la clase entidad para e
 
 ![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(42).png)
 
+Escojamos libreries y agregar jar
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(43).png) 
+
+Nos dirigimos a donde tenemos nuestro proyecto de clases entidad y buscamos nuestro .jar generado anteriormente que se encuentra en la carpeta dist 
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(44).png)
+
+Ahora lo agregamos
+
+![](https://github.com/hrjaramillo1/sesion_beans/blob/a36381cee89a9fc321af90f0916046a5a1fd19b9/Captura%20de%20pantalla%20(45).png)
