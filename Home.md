@@ -1,12 +1,13 @@
-Para poder crear nuestra conexión EJB con una base de datos mysql instalada en una maquina virtual seguiremos los siguientes pasos:
+### Para la realización del proyecto se necesita:
 
-se necesita:
 * vmware
 * wamp server
 * sistema operativo para la maquina virtual (windows 7 ultimate)
 * Netbeans
 
-* Obtener una base de datos publica 
+### Para el correcto fucionamiento seguiremos los siguientes pasos:
+
+1. [Obtener una base de datos publica](https://github.com/hrjaramillo1/Tarea2/wiki/Obtener-una-base-de-datos-publica)
 * Creación de base de datos
 * Conectar mysql con GlassFish Server
 * Creación de clases entidad
